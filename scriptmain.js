@@ -7,8 +7,7 @@
 const API_URL = "https://p1-two-orcin.vercel.app/api/gemini";
 
 // CONTROL ROOM ANALYTICS
-// tracker.js must load before this script in chat.html
-const analyticsChat = window.AnalysisTracker?.chat || null;
+// tracker.js must load before this 
 
 // PERSONALITIES
 const personalities = {
